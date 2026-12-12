@@ -1,0 +1,98 @@
+:root {
+  font: 15px/1.5 system-ui, 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  background: #e9eef4;
+  color: #18243c;
+}
+
+body {
+  margin: 0;
+}
+
+main {
+  max-width: 780px;
+  margin: 0 auto;
+  padding: 14px 16px 28px;
+}
+
+h1 {
+  font-size: 22px;
+  margin: 8px 0 12px;
+}
+
+h2 {
+  font-size: 16px;
+  margin: 18px 0 8px;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+button,
+select {
+  font: inherit;
+  padding: 0.3rem 0.6rem;
+}
+
+.status {
+  margin: 6px 0 10px;
+}
+
+#budget-ok[data-ok='true'] {
+  color: #0a7d33;
+  font-weight: 700;
+}
+
+#budget-ok[data-ok='false'] {
+  color: #b3261e;
+  font-weight: 700;
+}
+
+.screens {
+  display: flex;
+  width: max-content;
+  border: 1px solid #2c3e63;
+}
+
+/* 原生 240×120，CSS 放大 1.5 倍且保持硬边像素；接缝严格位于合并画面正中 */
+.screens canvas {
+  width: 360px;
+  height: 180px;
+  display: block;
+  margin: 0;
+  background: #0b1328;
+  image-rendering: pixelated;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 13px;
+  background: #fff;
+}
+
+th,
+td {
+  border: 1px solid #c7d2e2;
+  padding: 3px 6px;
+  text-align: left;
+}
+
+th {
+  background: #eef2f8;
+}
+
+td.seam {
+  max-width: 180px;
+  word-break: break-all;
+}

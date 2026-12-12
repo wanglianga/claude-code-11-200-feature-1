@@ -9,7 +9,7 @@ body {
 }
 
 main {
-  max-width: 780px;
+  max-width: 900px;
   margin: 0 auto;
   padding: 14px 16px 28px;
 }
@@ -27,7 +27,7 @@ h2 {
 nav {
   display: flex;
   flex-wrap: wrap;
-  gap: 12px;
+  gap: 14px;
   align-items: center;
   margin-bottom: 10px;
 }
@@ -48,6 +48,10 @@ select {
   margin: 6px 0 10px;
 }
 
+#selected[data-star='0'] {
+  color: #6b7788;
+}
+
 #budget-ok[data-ok='true'] {
   color: #0a7d33;
   font-weight: 700;
@@ -58,20 +62,20 @@ select {
   font-weight: 700;
 }
 
-.screens {
-  display: flex;
-  width: max-content;
+/* 原生 240×120，页面按 2 倍放大（480×240 CSS 像素）并保持硬边像素。 */
+.chart {
+  width: 480px;
+  height: 240px;
   border: 1px solid #2c3e63;
 }
 
-/* 原生 240×120，CSS 放大 1.5 倍且保持硬边像素；接缝严格位于合并画面正中 */
-.screens canvas {
-  width: 360px;
-  height: 180px;
-  display: block;
-  margin: 0;
+canvas {
   background: #0b1328;
+  width: 480px;
+  height: 240px;
+  display: block;
   image-rendering: pixelated;
+  cursor: crosshair;
 }
 
 table {
@@ -92,7 +96,7 @@ th {
   background: #eef2f8;
 }
 
-td.seam {
-  max-width: 180px;
+td.cands {
+  max-width: 220px;
   word-break: break-all;
 }
